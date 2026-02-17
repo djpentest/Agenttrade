@@ -1,0 +1,2 @@
+# Agenttrade
+Automatischer trading agent
